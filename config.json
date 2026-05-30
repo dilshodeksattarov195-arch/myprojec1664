@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "tokenuetch",
+        "uuid": 8431488,
+        "checksum": "2bqgmp"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
